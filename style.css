@@ -1,0 +1,55 @@
+  * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: gilroy;
+  }
+
+  html,
+  body {
+      height: 100%;
+      width: 100%;
+  }
+
+  main{
+    height: 100%;
+    width: 100%;
+    background-color: beige;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+  }
+
+  .child{
+    height: 15%;
+    width: 50%;
+    padding: 0 20px;
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    border-radius: 10px;
+    border: 1px solid red;
+  }
+
+  .child button{
+    padding: 1vmax 1.2vmax;
+    border-radius: 10px;
+    border: none;
+    background-color: teal;
+    color: white;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: all ease 0.4s;
+  }
+  .child button:active{
+    transform: scale(0.95);
+  }
+  .child h3{
+    font-size: 1.3rem;
+    color: red;
+  }
